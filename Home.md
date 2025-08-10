@@ -1,1 +1,1 @@
-Welcome to the pf2e-hero-point-deck-expansion wiki!
+Hello! This is where you can find the expansion cards, as well as the patches for the original deck.
