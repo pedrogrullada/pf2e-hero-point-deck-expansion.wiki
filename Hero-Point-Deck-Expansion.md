@@ -241,7 +241,11 @@ Play during your turn, or when the trigger for an item's activation is met.
 
 For this activation, reduce the number of actions required by 1. If the activation is a reaction, you can perform it as a free action instead.
 ## Perilous Patch-Up
+Play during your turn.
 
+You use Battle Medicine even if you don't have the feat or a _healer's toolkit_. If you're untrained in Medicine, your proficiency bonus is equal to your level for this attempt, as you desperately draw from your previous adventuring experiences. You take a –1 circumstance penalty if you don't have a _healer's toolkit_.
+
+**Special** If you already have Battle Medicine, you can play this card even if the target would be immune to your Battle Medicine due to having already used it on them.
 ## Friend Defend
 Play while you have your shield raised and an ally would take physical damage from an attack.
 
