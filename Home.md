@@ -1,1 +1,1 @@
-Hello! This is where you can find the expansion cards, as well as the patches for the original deck.
+Hello! This is where you can find the [expansion cards](https://github.com/pedrogrullada/pf2e-hero-point-deck-expansion/wiki/Expansion-Deck), as well as the [patches](https://github.com/pedrogrullada/pf2e-hero-point-deck-expansion/wiki/%22Balance%22-Patches) for the original deck.
