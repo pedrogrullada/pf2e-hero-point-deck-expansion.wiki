@@ -195,7 +195,7 @@ Play when you start your turn prone
 
 You stand up. This movement doesn't trigger reactions.
 
-Special If you have Kip Up, you additionally Step or Interact to draw or pick up an item.
+**Special** If you have Kip Up, you additionally Step or Interact to draw or pick up an item.
 ## Placebo Defenses
 Plan when you would roll a Fortitude or Reflex save
 
