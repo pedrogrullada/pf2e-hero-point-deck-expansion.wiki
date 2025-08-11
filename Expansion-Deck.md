@@ -251,4 +251,4 @@ Play while you have your shield raised and an ally would take physical damage fr
 
 You Stride towards that ally. If you end that movement adjacent to them, you Shield Block the triggering attack (even if you don't have the feat), except the shield reduces the damage your ally takes instead of yours.
 
-**Special** You can play this card with the Shield spell instead, in which case the triggering damage doesn't need to be physical. After using Shield Block in this way, you become immune to shield as normal.
+**Special** You can play this card with the _shield_ spell instead, in which case the triggering damage doesn't need to be physical. After using Shield Block in this way, you become immune to _shield_ as normal.
