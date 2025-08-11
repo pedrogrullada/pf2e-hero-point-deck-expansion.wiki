@@ -19,7 +19,7 @@ Play when you critically hit an enemy or apply an enemy's weakness.
 
 You give your ally an opportunity to follow up your assault! Choose an ally, and their initiative position is moved to directly after yours. Your turn then ends, and the chosen ally gains a circumstance bonus equal to 1 + the number of actions you had left to one attack roll or skill check they attempt against the triggering enemy.
 
-The chosen ally chooses which roll to use the bonus on before rolling, and the bonus is lost if not used by the end of their turn.## 
+The chosen ally chooses which roll to use the bonus on before rolling, and the bonus is lost if not used by the end of their turn.
 ## Get a Hold of Yourself!
 Play when a conscious ally becomes inflicted with a harmful condition.
 
