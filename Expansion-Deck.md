@@ -1,4 +1,4 @@
-Welcome! Here are the cards in this module's expansion. The header has the name of the card, the next paragraph has the information on when the card can be played (its trigger, if you will), and next are the effects of the card.
+Here are the cards in this module's expansion. The header has the name of the card, the next paragraph has the information on when the card can be played (its trigger, if you will), and next are the effects of the card.
 
 ## Me First
 
