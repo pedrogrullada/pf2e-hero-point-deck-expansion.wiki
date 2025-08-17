@@ -28,3 +28,6 @@ Here's a summary of each balance patch.
 ### Channel Life Force
 
 * You no longer become drained 1 after using the regained focus point.
+
+## Flash on Insight
+- You gain information as though you had succeeded in Recall Knowledge. If the check is too difficult for you to actually succeed, you gain Dubious Knowledge information instead.
