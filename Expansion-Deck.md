@@ -252,3 +252,18 @@ Play while you have your shield raised and an ally would take physical damage fr
 You Stride towards that ally. If you end that movement adjacent to them, you Shield Block the triggering attack (even if you don't have the feat), except the shield reduces the damage your ally takes instead of yours.
 
 **Special** You can play this card with the _shield_ spell instead, in which case the triggering damage doesn't need to be physical. After using Shield Block in this way, you become immune to _shield_ as normal.
+
+## Glimpse of Failure
+Play when you fail or critically fail a check.
+
+A vision of your downfall flashes before your eyes, allowing you to right your destiny at the last second. You gain a +1 status bonus to the triggering check retroactively, potentially changing its outcome.
+
+## Flourishing Defense
+Play at the start of your turn while wearing armor or wielding a shield.
+
+You skillfully deflect and turn away from attacks, making the most out of your defensive tools. For 1 minute or until you are critically hit, your armor's item bonus to AC increases by 1, or the Hardness of your shield increases by 5.
+
+## Revel in Arrogance
+Play when you critically succeed on saving throw forced by a creature, or a creature critically fails an attack roll against you.
+
+You Demoralize the triggering creature. For this attempt, you ignore the usual penalty due to the target not understanding you, and its frightened value does not decrease until the end of its next turn. If you are untrained in Intimidation, you become trained for this attempt.
